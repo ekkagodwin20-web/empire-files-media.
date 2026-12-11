@@ -78,6 +78,22 @@ Sources: <sources from script.json, short form>.
 #Brand #Other #BusinessHistory #Shorts #EmpireFiles
 ```
 
+## No duplicates (check before every build and every upload)
+
+Only one task may run the pipeline: the **cloud** task. The PC task `empire-files-daily` is paused; if you are
+running on the Windows PC anyway, log "skipped: cloud task owns the pipeline" and stop.
+
+1. **Before building:** `git pull --rebase`, then claim the episode by appending
+   `<UTC time> | #NN <topic> | CLAIMED` to `runs.log`, commit and push. If the push is rejected, pull and look again:
+   if someone else claimed that number or topic, pick the next one. Never build a number or topic that is already
+   claimed, built or on the channel.
+2. **Right before each YouTube upload,** list the channel's videos (`search?forMine=true&type=video&order=date&maxResults=50`)
+   and check titles and descriptions for the same brand/topic and for `Empire Files #NN`. If it's already there,
+   don't upload: log "duplicate, skipped" and move on.
+3. **One upload attempt per video per run.** If `youtube_upload_video` returns an error or times out, check the channel
+   again before any retry: an upload can succeed even when the tool reports a failure. If you can't tell, don't
+   retry; log it, and the next run checks the channel first.
+
 ## Hard rules
 
 - **If anything fails** (a fact can't be sourced, a render check still fails after two fix rounds, catbox or Zapier

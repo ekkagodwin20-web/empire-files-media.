@@ -61,7 +61,7 @@ Next episode number: **#17**.
 
 ## 6. Posting
 
-- **Automated since 2026-12-11:** the scheduled task `empire-files-daily` (every 4 h) follows
+- **Automated since 2026-12-11:** the **cloud** scheduled task (daily 04:30 UTC; the PC task `empire-files-daily` is paused) follows
   `AUTOMATION.md`: keeps 10 days queued so posting continues while the PC is off, builds up to 2 episodes per run, uploads via Zapier + catbox (owner gave
   standing permission), and logs to `runs.log`. Owner doesn't need to be asked.
 
