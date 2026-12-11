@@ -100,6 +100,9 @@ machine is Linux and starts empty every run, and nothing from an earlier run sur
 - **Build:** `bash _empire-files/new-episode.sh <NN> <slug>`; the voice/words scripts are
   `~/.faceless-shorts/venv/bin/python skill/scripts/voice.py <proj>` and `words.py <proj>`. Ignore the Windows-only
   gotchas (PATH refresh, BOM, Git Bash path).
+- **Pending uploads:** if `runs.log` names a verified catbox URL for an episode that isn't on the channel yet (e.g. #16
+  Excite/Google, `https://files.catbox.moe/u917m2.mp4`, 8659184 bytes, slot 2026-12-16T14:30:00Z), re-check its size and
+  upload from that URL first. If Zapier says "throttled", don't retry in a loop: log it and try again next run.
 - **Build and upload in the same run.** Renders aren't committed (too big), so a video built but not uploaded in a run
   is lost; its project files are kept so the next run can re-render it.
 - **Save progress before the run ends:** commit the new episode's `script.json`, `src/`, `data/*.json`, plus
