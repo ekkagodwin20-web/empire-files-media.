@@ -3,3 +3,5 @@
 2026-12-11 12:11Z | start | cloud run
 2026-12-11 12:11Z | cloud run | failed | - | - | files.catbox.moe blocked by this session's network policy (proxy 403), so no upload route; queue still Dec 12-15 (4 days), #16 still not uploaded; nothing built. Fix: allow files.catbox.moe and catbox.moe in the cloud environment's network settings
 2026-12-11 12:14Z | setup | upload route switched to GitHub media branch (catbox blocked in cloud); #16 hosted at raw.githubusercontent.com .../media/shorts/ef16-excite-google.mp4 (8659184 bytes verified); PC task paused
+2026-12-11 12:15Z | start | cloud run
+2026-12-11 12:15Z | #16 Excite/Google | upload FAILED | - | (target 2026-12-16T14:30:00Z) | media-branch URL verified 8659184 bytes; Zapier youtube_upload_video 'throttled without retry'; channel checked, nothing uploaded; queue Dec 12-15 (4 days); no new build since upload route throttled (renders not kept); retry next run
