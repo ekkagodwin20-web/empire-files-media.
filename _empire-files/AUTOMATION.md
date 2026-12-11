@@ -1,0 +1,91 @@
+# Empire Files: unattended daily run
+
+This is the checklist the scheduled task (`empire-files-daily`) follows. The owner gave standing permission on
+2026-12-11 to build, upload and schedule Empire Files Shorts without asking, including uploading the MP4 to catbox.moe
+(public, permanent) so Zapier can fetch it. Read `PLAYBOOK.md` first every run: it has the format, look, voice, facts
+and posting rules, and it wins if anything here disagrees.
+
+## Goal of each run
+
+YouTube publishes scheduled videos by itself, so the PC only has to be on to **build and upload**. Keep a big buffer
+so the channel keeps posting while the owner's PC is off or offline:
+**target 10 future days scheduled**, one Short per day at **07:15 UTC** (12:45 PM IST).
+
+The task runs every 4 hours. Each run:
+- first uploads any finished-but-not-uploaded episodes;
+- then, if fewer than 10 future days are scheduled, builds and uploads **up to 2 new episodes** (one at a time,
+  each fully checked before the next);
+- if the queue is already 10+ days ahead, only checks and logs (one short line).
+
+If `runs.log` shows another run started less than 3 hours ago and has no finish line, assume it's still going:
+log "skipped, previous run active" and stop.
+
+## Steps
+
+1. **Read state.** `PLAYBOOK.md` (next episode number, used topics, backlog, lessons) and the tail of `runs.log`.
+2. **Read the channel queue** with Zapier `youtube_make_api_get_request`:
+   `search?part=snippet&forMine=true&type=video&order=date&maxResults=25`, then
+   `videos?part=status&id=...` for the newest ones. Note every `publishAt` in the future.
+3. **Upload anything already built.** Any `~/faceless-shorts/ef<NN>-*/renders/*.mp4` whose title isn't on the channel
+   gets uploaded first (step 7) into the next free slot. Exception: **#16 Excite/Google goes in the posting-time test
+   slot, 2026-12-16T14:30:00Z**, as the playbook says.
+4. **Pick a topic** from the PLAYBOOK backlog (first unused, unless it can't be sourced). It must fit the format:
+   famous brand + one surprising twist + a dollar figure, ending on an A/B debate.
+   If fewer than 5 topics are left in the backlog, research and add new ones first (famous brands, near-death
+   comebacks, famous missed deals; never one already in "Used").
+5. **Fact-check with the web** (WebSearch): every number and date needs **two reliable sources** (major press, company
+   filings, museums, books). Where they disagree, use the safer figure and say so in the description. If a topic
+   can't be sourced this way, skip it, note why in `runs.log`, and take the next one. No contested framings.
+6. **Build**, exactly as PLAYBOOK section 5:
+   - `powershell -File ~/faceless-shorts/_empire-files/new-episode.ps1 -Number <NN> -Slug <slug>`
+   - write `script.json` (about 75 words, ~32 s, "Option A." / "Option B.", unique first words for caption chunks)
+     and `src/shots.js` (start from `kit/shots.example.js` and reuse bits from earlier episodes like ef16's
+     `stamp()`, `tag()`, `tower()`).
+   - voice: find the skill folder the same way `new-episode.ps1` does (newest `faceless-shorts` folder under
+     `%LOCALAPPDATA%\Claude-Data` that has `scripts\new_video.sh`), then
+     `~/.faceless-shorts/venv/Scripts/python.exe <skill>/scripts/voice.py <proj>` and `words.py <proj>`.
+   - in the project: `node tools/capture.mjs check`, then `sheet review/all.jpg 0.5 10`.
+   - **Look at every frame of the sheet yourself.** Fix overlaps, props over faces, empty frames longer than ~1 s,
+     anything in the header zone (y < 330), captions shorter than ~0.4 s in the check table. Re-check after fixing.
+   - `cues` → `python tools/mix.py .` → `video renders/<name>.mp4`; cover with `frames review/cover <t>` on the payoff.
+   - Gotchas: refresh PATH at the start of every PowerShell call; write JSON without a BOM.
+7. **Upload (Zapier route).**
+   - Upload the MP4 to catbox.moe:
+     `curl -s -F "reqtype=fileupload" -F "fileToUpload=@<mp4>" https://catbox.moe/user/api.php` → returns the URL.
+   - Verify with a full GET download: the byte count must equal the local file. Retry once; if it still fails, stop.
+   - `youtube_upload_video`: `video` = the catbox URL, title in the channel style
+     (`Brand: The Twist With a Dollar Figure <emoji> #shorts`), description in the house template (below),
+     ~10 tags, `category_id` 27, `made_for_kids` false, `default_language` and `default_audio_language` "en",
+     `privacy_status` private, `publish_at` = the next free day after the last scheduled one, `T07:15:00Z`.
+   - Confirm with `videos?part=status,processingDetails&id=<id>` that `publishAt` is set. If the upload went through
+     but `publishAt` is missing, set it with a `videos?part=status` update; never leave a video public early.
+8. **Record.** Update `PLAYBOOK.md`: next episode number, add the topic to "Used", remove it from the backlog, add
+   any lasting lesson to the Changelog. Append one line to `runs.log`:
+   `YYYY-MM-DD HH:MM | #NN topic | built/uploaded/skipped | video id | publishAt | notes`.
+
+## Description template
+
+```
+<A/B question> (A) or <other side> (B)? 👇 Comment A or B
+
+<2 short paragraphs: the story and the payoff number.>
+
+Empire Files #NN — follow for a new business story every day.
+📌 Empire Files — every empire has a story. Subscribe for more business rise-and-fall stories.
+
+Sources: <sources from script.json, short form>.
+
+#Brand #Other #BusinessHistory #Shorts #EmpireFiles
+```
+
+## Hard rules
+
+- **If anything fails** (a fact can't be sourced, a render check still fails after two fix rounds, catbox or Zapier
+  errors): **don't upload a half-good video.** Leave the project on disk, write what broke in `runs.log`, and end
+  the run. The next run will pick it up. The queue buffer covers a missed day.
+- Only ever upload to the Empire Files channel. Never delete, unlist or edit other videos; never change channel
+  settings; never reply to or delete comments.
+- No brand logos, no real people's faces; companies on paper slips only.
+- Don't spoof user agents or route around blocked hosts. If catbox stops working, stop and log it.
+- Never more than two new episodes per run, and never schedule two videos on the same day.
+- Write a `start` line to `runs.log` when a run begins and a `done`/`failed` line when it ends.

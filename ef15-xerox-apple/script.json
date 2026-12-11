@@ -1,0 +1,27 @@
+{
+  "title": "Xerox: The Copier Company That Showed Apple the Future",
+  "header": { "tag": "EMPIRE FILE #15", "q": "WHO GAVE IT AWAY?" },
+  "voice": "bm_george",
+  "speed": 0.93,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.32,
+  "music": "bed",
+  "sources": [
+    "Computer History Museum, 'Xerox PARC' (Apple's team saw the Alto's graphical interface in December 1979)",
+    "Fortune, 24 Aug 2014, Larry Tesler on Jobs's PARC visit (Xerox bought a roughly $1 million stake in Apple at a bargain price)",
+    "Stanford, 'The Xerox PARC Visit' (Lisa and Macintosh work; mouse-driven interface)"
+  ],
+  "lines": [
+    { "text": "In nineteen seventy-nine, Xerox had a computer", "caps": "In *1979, | Xerox had | a *computer" },
+    { "text": "with windows, icons and a mouse.", "caps": "with *windows, | icons and a *mouse." },
+    { "text": "Then Steve Jobs came to see it,", "caps": "Then Steve *Jobs | came to *see it," },
+    { "text": "in a deal that let Xerox buy a stake in Apple for about one million dollars.", "caps": "Xerox got a stake | in *Apple | for *$1 million." },
+    { "text": "Apple built those ideas into the Lisa and the Mac,", "caps": "Apple built them | into the *Lisa | and the *Mac," },
+    { "text": "while Xerox mostly kept making copiers.", "caps": "Xerox kept making | *copiers." },
+    { "text": "Today, Apple is worth trillions.", "caps": "Apple is worth | *trillions.", "gap": 0.55 },
+    { "text": "So, did Xerox give away the future? Option A.", "caps": "Gave away the | *future? | Option *A", "gap": 0.2 },
+    { "text": "Or did Jobs just see it first? Option B.", "caps": "Or Jobs saw it | *first? | Option *B", "gap": 0.2 }
+  ]
+}
+

@@ -1,0 +1,27 @@
+{
+  "title": "Excite: The Company That Could Have Bought Google for $750,000",
+  "header": { "tag": "EMPIRE FILE #16", "q": "WHO SAID NO?" },
+  "voice": "bm_george",
+  "speed": 0.93,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.32,
+  "music": "bed",
+  "sources": [
+    "Fortune, 29 Sep 2010, 'Excite passed up buying Google for $750,000 in 1999' (Vinod Khosla at TechCrunch Disrupt)",
+    "TechCrunch, 29 Sep 2010, 'When Google Wanted To Sell To Excite For Under $1 Million — And They Passed'",
+    "CNBC, 2 Mar 2015, former Excite CEO George Bell on why he passed on buying Google (some accounts give the first asking price as about $1.6-1.7 million)"
+  ],
+  "lines": [
+    { "text": "In nineteen ninety-nine, two students tried to sell their search engine to Excite,", "caps": "In *1999, | two *students | tried to *sell | their search *engine | to *Excite," },
+    { "text": "one of the biggest sites on the web, for one million dollars.", "caps": "one of the *biggest sites, | for *$1 million." },
+    { "text": "Excite said no.", "caps": "Excite said *no." },
+    { "text": "The price dropped to seven hundred and fifty thousand.", "caps": "The price *dropped | to *$750,000." },
+    { "text": "Excite said no again.", "caps": "Excite said no *again." },
+    { "text": "The students were Larry Page and Sergey Brin,", "caps": "The students were | Larry *Page | and Sergey *Brin," },
+    { "text": "and the search engine was Google.", "caps": "the search engine | was *Google." },
+    { "text": "Today, Google is worth trillions.", "caps": "Google is worth | *trillions.", "gap": 0.55 },
+    { "text": "So, worst no in tech? Option A.", "caps": "Worst no | in *tech? | Option *A", "gap": 0.2 },
+    { "text": "Or a fair call? Option B.", "caps": "Or a fair *call? | Option *B", "gap": 0.2 }
+  ]
+}

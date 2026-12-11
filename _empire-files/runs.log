@@ -1,0 +1,2 @@
+2026-12-11 | setup | daily automation created; queue: #12-#15 Dec 12-15 07:15Z; #16 built, not yet uploaded (test slot 2026-12-16T14:30:00Z)
+2026-12-11 12:01Z | #16 Excite/Google | upload FAILED | - | (target 2026-12-16T14:30:00Z) | catbox ok (https://files.catbox.moe/u917m2.mp4, size verified 8659184); Zapier youtube_upload_video 'throttled without retry' x2, nothing on channel; queue Dec 12-15 07:15Z (4 days) so no new build; next run: retry #16 (catbox URL reusable)

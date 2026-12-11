@@ -1,0 +1,22 @@
+{
+  "title": "Brand: The Twist With a Dollar Figure",
+  "header": { "tag": "EMPIRE FILE #NN", "q": "WHO SAID NO?" },
+  "voice": "bm_george",
+  "speed": 0.93,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.32,
+  "music": "bed",
+  "sources": [
+    "Source 1 (what it supports)",
+    "Source 2 (what it supports)"
+  ],
+  "lines": [
+    { "text": "In nineteen ninety-something, Brand was ...", "caps": "In *1990s, | Brand was | in *trouble," },
+    { "text": "... the twist ...", "caps": "the *twist" },
+    { "text": "... the dollar figure, said as words ...", "caps": "*$X million" },
+    { "text": "... the payoff number ...", "caps": "*$Y billion.", "gap": 0.55 },
+    { "text": "So, was it the worst mistake ever? Option A.", "caps": "Worst *mistake? | Option *A", "gap": 0.2 },
+    { "text": "Or a fair call? Option B.", "caps": "Or a fair *call? | Option *B", "gap": 0.2 }
+  ]
+}

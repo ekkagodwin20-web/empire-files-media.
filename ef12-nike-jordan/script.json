@@ -1,0 +1,26 @@
+{
+  "title": "Nike: The Shoe Deal Michael Jordan Didn't Want",
+  "header": { "tag": "EMPIRE FILE #12", "q": "WHO MISSED OUT?" },
+  "voice": "bm_george",
+  "speed": 0.93,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.32,
+  "music": "bed",
+  "sources": [
+    "ESPN Playbook, 'How Nike landed Michael Jordan' (5-year deal worth about $2.5 million; Adidas did not make a competitive offer)",
+    "Hibbett / JD Sports, Air Jordan history (Nike expected about $3 million in sales; first-year sales over $126 million)"
+  ],
+  "lines": [
+    { "text": "In nineteen eighty-four,", "caps": "In *1984," },
+    { "text": "a rookie named Michael Jordan didn't even want Nike.", "caps": "a rookie named | Michael *Jordan | didn't want *Nike." },
+    { "text": "He wanted Adidas, but Adidas wouldn't make a serious offer.", "caps": "He wanted *Adidas, | but Adidas | *wouldn't | make an *offer." },
+    { "text": "So Nike bet big:", "caps": "So Nike bet *big:" },
+    { "text": "two and a half million dollars, and his name on a shoe.", "caps": "*$2.5 million, | his *name | on a *shoe." },
+    { "text": "Nike hoped to sell three million dollars' worth in a few years.", "caps": "Nike hoped for | *$3 million | in a few *years." },
+    { "text": "In year one, it sold one hundred and twenty-six million.", "caps": "In year *one, | it sold | *$126 million.", "gap": 0.55 },
+    { "text": "So, was Adidas's miss the worst in sports? Option A.", "caps": "Worst miss | in *sports? | Option *A", "gap": 0.2 },
+    { "text": "Or just bad luck? Option B.", "caps": "Or just bad *luck? | Option *B", "gap": 0.2 }
+  ]
+}
+

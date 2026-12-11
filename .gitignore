@@ -1,0 +1,6 @@
+# big or regenerated files: not needed by cloud runs
+_selftest/
+*/renders/
+*/review/
+*/data/*.wav
+node_modules/

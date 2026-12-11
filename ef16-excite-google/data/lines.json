@@ -1,0 +1,67 @@
+{
+ "duration": 32.477,
+ "voice": "bm_george",
+ "speed": 0.93,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In nineteen ninety-nine, two students tried to sell their search engine to Excite,",
+   "start": 0.35,
+   "end": 5.25
+  },
+  {
+   "i": 1,
+   "text": "one of the biggest sites on the web, for one million dollars.",
+   "start": 5.76,
+   "end": 9.642
+  },
+  {
+   "i": 2,
+   "text": "Excite said no.",
+   "start": 9.962,
+   "end": 11.297
+  },
+  {
+   "i": 3,
+   "text": "The price dropped to seven hundred and fifty thousand.",
+   "start": 11.617,
+   "end": 15.187
+  },
+  {
+   "i": 4,
+   "text": "Excite said no again.",
+   "start": 15.507,
+   "end": 17.185
+  },
+  {
+   "i": 5,
+   "text": "The students were Larry Page and Sergey Brin,",
+   "start": 17.505,
+   "end": 20.565
+  },
+  {
+   "i": 6,
+   "text": "and the search engine was Google.",
+   "start": 20.955,
+   "end": 22.765
+  },
+  {
+   "i": 7,
+   "text": "Today, Google is worth trillions.",
+   "start": 23.085,
+   "end": 25.631
+  },
+  {
+   "i": 8,
+   "text": "So, worst no in tech? Option A.",
+   "start": 26.181,
+   "end": 28.804
+  },
+  {
+   "i": 9,
+   "text": "Or a fair call? Option B.",
+   "start": 29.004,
+   "end": 31.277
+  }
+ ]
+}
