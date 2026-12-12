@@ -1,26 +1,55 @@
 {
   "title": "Starbucks: The Night It Shut 7,100 Stores to Save Itself",
-  "header": { "tag": "EMPIRE FILE #14", "q": "WHO SHUT IT ALL?" },
+  "header": {
+    "q": "WHO SHUT IT ALL?"
+  },
   "voice": "af_heart",
   "speed": 1.0,
   "lead": 0.35,
   "outro": 1.2,
   "gap": 0.32,
   "music": "comeback",
+  "turn": 4,
   "sources": [
     "NPR, 27 Feb 2008, 'Starbucks Baristas Relearn Art Of Coffee Making' (about 7,100 company-operated US stores closed on the evening of 26 Feb 2008 for retraining)",
     "Time, Feb 2008, 'Starbucks Looks for a Fresh Jolt' (135,000 baristas retrained; Howard Schultz back as CEO in January 2008)",
     "Howard Schultz, Onward (2011), excerpt via NPR"
   ],
   "lines": [
-    { "text": "In two thousand eight, Starbucks was in trouble:", "caps": "In *2008, | Starbucks was in *trouble:" },
-    { "text": "customers were leaving, and the stock had fallen hard.", "caps": "customers *leaving, | the stock *falling." },
-    { "text": "So Howard Schultz came back as boss,", "caps": "Howard *Schultz | came *back," },
-    { "text": "and one February evening, he shut about seven thousand one hundred stores at once.", "caps": "one February *evening, | he shut | *7,100 stores." },
-    { "text": "Why? To teach a hundred and thirty-five thousand baristas to make espresso again.", "caps": "*Why? | to teach | *135,000 baristas | *espresso again." },
-    { "text": "Critics laughed, but Starbucks came back bigger than ever.", "caps": "Critics *laughed, | but it came back | *bigger.", "gap": 0.55 },
-    { "text": "So, genius reset? Option A.", "caps": "Genius *reset? | Option *A", "gap": 0.2 },
-    { "text": "Or an expensive stunt? Option B.", "caps": "Or an expensive *stunt? | Option *B", "gap": 0.2 }
+    {
+      "text": "In two thousand eight, Starbucks was in trouble:",
+      "caps": "In *2008, | Starbucks was in *trouble:"
+    },
+    {
+      "text": "customers were leaving, and the stock had fallen hard.",
+      "caps": "customers *leaving, | the stock *falling."
+    },
+    {
+      "text": "So Howard Schultz came back as boss,",
+      "caps": "Howard *Schultz | came *back,"
+    },
+    {
+      "text": "and one February evening, he shut about seven thousand one hundred stores at once.",
+      "caps": "one February *evening, | he shut | *7,100 stores."
+    },
+    {
+      "text": "Why? To teach a hundred and thirty-five thousand baristas to make espresso again.",
+      "caps": "*Why? | to teach | *135,000 baristas | *espresso again."
+    },
+    {
+      "text": "Critics laughed, but Starbucks came back bigger than ever.",
+      "caps": "Critics *laughed, | but it came back | *bigger.",
+      "gap": 0.55
+    },
+    {
+      "text": "So, genius reset? Option A.",
+      "caps": "Genius *reset? | Option *A",
+      "gap": 0.2
+    },
+    {
+      "text": "Or an expensive stunt? Option B.",
+      "caps": "Or an expensive *stunt? | Option *B",
+      "gap": 0.2
+    }
   ]
 }
-

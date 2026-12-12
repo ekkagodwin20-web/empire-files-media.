@@ -1,26 +1,55 @@
 {
   "title": "Nintendo: The Partner It Dumped Built the PlayStation",
-  "header": { "tag": "EMPIRE FILE #13", "q": "WHO WALKED AWAY?" },
+  "header": {
+    "q": "WHO WALKED AWAY?"
+  },
   "voice": "af_heart",
   "speed": 1.0,
   "lead": 0.35,
   "outro": 1.2,
   "gap": 0.32,
   "music": "comeback",
+  "turn": 3,
   "sources": [
     "Wikipedia, 'Super NES CD-ROM' (Sony developed a CD add-on for Nintendo under a 1988 contract, called the Play Station; Sony showed it at Summer CES, June 1991, and the next day Nintendo announced a partnership with Philips)",
     "UPI, 3 June 1991, 'Nintendo and Philips vs Sony in new video game war'",
     "Sony Interactive Entertainment: the original PlayStation shipped over 100 million units"
   ],
   "lines": [
-    { "text": "In nineteen ninety-one, Sony was building a CD add-on for Nintendo,", "caps": "In *1991, | Sony was building | a CD for *Nintendo," },
-    { "text": "and Sony even called it the Play Station.", "caps": "called the | *Play Station." },
-    { "text": "Sony showed it off at a big trade show,", "caps": "Sony showed it off | at a big *show," },
-    { "text": "but the very next day, Nintendo announced a deal with Philips instead.", "caps": "but the *next day, | a deal with | *Philips instead." },
-    { "text": "So Sony kept the name and built its own console.", "caps": "Sony kept the *name | and built | its *own." },
-    { "text": "The PlayStation sold over one hundred million.", "caps": "The *PlayStation | sold over | *100 million.", "gap": 0.55 },
-    { "text": "So, was dropping Sony Nintendo's worst move? Option A.", "caps": "Nintendo's worst | *move? | Option *A", "gap": 0.2 },
-    { "text": "Or a fair call? Option B.", "caps": "Or a fair *call? | Option *B", "gap": 0.2 }
+    {
+      "text": "In nineteen ninety-one, Sony was building a CD add-on for Nintendo,",
+      "caps": "In *1991, | Sony was building | a CD for *Nintendo,"
+    },
+    {
+      "text": "and Sony even called it the Play Station.",
+      "caps": "called the | *Play Station."
+    },
+    {
+      "text": "Sony showed it off at a big trade show,",
+      "caps": "Sony showed it off | at a big *show,"
+    },
+    {
+      "text": "but the very next day, Nintendo announced a deal with Philips instead.",
+      "caps": "but the *next day, | a deal with | *Philips instead."
+    },
+    {
+      "text": "So Sony kept the name and built its own console.",
+      "caps": "Sony kept the *name | and built | its *own."
+    },
+    {
+      "text": "The PlayStation sold over one hundred million.",
+      "caps": "The *PlayStation | sold over | *100 million.",
+      "gap": 0.55
+    },
+    {
+      "text": "So, was dropping Sony the worst move Nintendo made? Option A.",
+      "caps": "the worst *move | *Nintendo made? | Option *A",
+      "gap": 0.2
+    },
+    {
+      "text": "Or a fair call? Option B.",
+      "caps": "Or a fair *call? | Option *B",
+      "gap": 0.2
+    }
   ]
 }
-

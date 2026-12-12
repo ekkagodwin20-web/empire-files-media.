@@ -17,12 +17,12 @@ Next episode number: **#17**.
 - **~32 s long** (match the Marvel Short). New format holds **70%+ average view percentage**; old 42-45 s ones held ~40-46%.
 - **End on an A/B debate**, said out loud, plus "COMMENT A OR B" on screen. Comments are still weak (~2 total), so keep
   pushing: ask the question in the voice, pin a comment that starts the debate.
-- Subscribers barely move: keep the **"Empire Files #NN — follow for a new business story every day"** line in descriptions.
+- Subscribers barely move: keep a **"Follow Empire Files for a new business story every day."** line in descriptions. **No "#NN" series numbers anywhere** (not on screen, not in titles or descriptions): owner finds them unappealing (12 Dec 2026).
 
 ## 2. Look (Paper Atlas style + the house kit)
 
 - Style: faceless-shorts **Paper Atlas** (parchment, cut paper, crimson + gold, torn-paper captions).
-- House kit `kit/ef.js` adds: `header(tag, q)` (gold "EMPIRE FILE #NN" tag + crimson question, drawn every frame by
+- House kit `kit/ef.js` adds: `header(tag, q)` (crimson question only; no series-number tag, drawn every frame by
   `kit/main.js`), `floor()` (brown ground band the captions sit on), `money`, `big` numbers, `abCards`, `player`, `box`,
   `shoe`, `consoleBox`, `cup`, `store`, `computer`, `copier`, `US` map outline.
 - **No brand logos.** Companies are named on paper slips (`K.slip('NIKE', ...)`); products are generic paper shapes.

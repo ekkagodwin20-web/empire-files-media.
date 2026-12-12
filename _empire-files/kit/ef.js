@@ -7,14 +7,11 @@ const SERIF = 'Caladea';
 export const NIGHT = '#2F3550';
 export const FLOOR_Y = 1300;
 
-/** series header: gold tag + crimson question (drawn outside the camera, every frame) */
+/** series header: crimson question only (the "EMPIRE FILE #NN" tag was removed 12 Dec 2026, owner found it unappealing) */
 export function header(tag, q, a = 1) {
-  if (!tag || a <= 0) return;
-  ctx.save(); ctx.globalAlpha = a; ctx.font = `700 46px ${SERIF}`; ctx.letterSpacing = '5px';
-  const w = ctx.measureText(tag).width + 70;
-  cut(P_rr(540 - w / 2, 120, w, 84, 4), P.gold, { shadow: 0.6, edge: 4 });
-  ctx.fillStyle = P.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(tag, 540, 166);
-  if (q) { ctx.font = `700 58px ${SERIF}`; ctx.fillStyle = P.crimson; ctx.fillText(q, 540, 268); }
+  if (!q || a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.letterSpacing = '5px'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = `700 58px ${SERIF}`; ctx.fillStyle = P.crimson; ctx.fillText(q, 540, 200);
   ctx.letterSpacing = '0px'; ctx.restore();
 }
 export function day(seed = 1) { K.parchment(seed); }

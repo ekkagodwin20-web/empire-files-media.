@@ -1,55 +1,55 @@
 {
- "duration": 31.717,
- "voice": "bm_george",
- "speed": 0.93,
+ "duration": 27.547,
+ "voice": "af_heart",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "In two thousand eight, Starbucks was in trouble:",
    "start": 0.35,
-   "end": 3.1
+   "end": 2.75
   },
   {
    "i": 1,
    "text": "customers were leaving, and the stock had fallen hard.",
-   "start": 3.48,
-   "end": 6.683
+   "start": 3.18,
+   "end": 5.861
   },
   {
    "i": 2,
    "text": "So Howard Schultz came back as boss,",
-   "start": 7.003,
-   "end": 9.283
+   "start": 6.181,
+   "end": 8.171
   },
   {
    "i": 3,
    "text": "and one February evening, he shut about seven thousand one hundred stores at once.",
-   "start": 9.683,
-   "end": 14.841
+   "start": 8.531,
+   "end": 12.912
   },
   {
    "i": 4,
    "text": "Why? To teach a hundred and thirty-five thousand baristas to make espresso again.",
-   "start": 15.161,
-   "end": 20.588
+   "start": 13.232,
+   "end": 18.03
   },
   {
    "i": 5,
    "text": "Critics laughed, but Starbucks came back bigger than ever.",
-   "start": 20.908,
-   "end": 24.325
+   "start": 18.35,
+   "end": 21.127
   },
   {
    "i": 6,
    "text": "So, genius reset? Option A.",
-   "start": 24.875,
-   "end": 27.339
+   "start": 21.677,
+   "end": 23.767
   },
   {
    "i": 7,
    "text": "Or an expensive stunt? Option B.",
-   "start": 27.539,
-   "end": 30.317
+   "start": 23.967,
+   "end": 26.147
   }
  ]
 }

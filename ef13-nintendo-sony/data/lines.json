@@ -1,55 +1,55 @@
 {
- "duration": 31.48,
- "voice": "bm_george",
- "speed": 0.93,
+ "duration": 27.356,
+ "voice": "af_heart",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "In nineteen ninety-one, Sony was building a CD add-on for Nintendo,",
    "start": 0.35,
-   "end": 4.99
+   "end": 4.59
   },
   {
    "i": 1,
    "text": "and Sony even called it the Play Station.",
-   "start": 5.44,
-   "end": 7.894
+   "start": 5.03,
+   "end": 7.136
   },
   {
    "i": 2,
    "text": "Sony showed it off at a big trade show,",
-   "start": 8.214,
-   "end": 10.684
+   "start": 7.456,
+   "end": 9.496
   },
   {
    "i": 3,
    "text": "but the very next day, Nintendo announced a deal with Philips instead.",
-   "start": 11.124,
-   "end": 15.474
+   "start": 9.936,
+   "end": 13.67
   },
   {
    "i": 4,
    "text": "So Sony kept the name and built its own console.",
-   "start": 15.794,
-   "end": 19.4
+   "start": 13.99,
+   "end": 16.72
   },
   {
    "i": 5,
    "text": "The PlayStation sold over one hundred million.",
-   "start": 19.72,
-   "end": 22.913
+   "start": 17.04,
+   "end": 19.582
   },
   {
    "i": 6,
-   "text": "So, was dropping Sony Nintendo's worst move? Option A.",
-   "start": 23.463,
-   "end": 27.608
+   "text": "So, was dropping Sony the worst move Nintendo made? Option A.",
+   "start": 20.132,
+   "end": 23.994
   },
   {
    "i": 7,
    "text": "Or a fair call? Option B.",
-   "start": 27.808,
-   "end": 30.08
+   "start": 24.194,
+   "end": 25.956
   }
  ]
 }

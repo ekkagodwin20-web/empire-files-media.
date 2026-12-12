@@ -1,61 +1,61 @@
 {
- "duration": 32.244,
- "voice": "bm_george",
- "speed": 0.93,
+ "duration": 27.659,
+ "voice": "af_heart",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "In nineteen seventy-nine, Xerox had a computer",
    "start": 0.35,
-   "end": 3.653
+   "end": 3.321
   },
   {
    "i": 1,
    "text": "with windows, icons and a mouse.",
-   "start": 3.653,
-   "end": 6.201
+   "start": 3.321,
+   "end": 5.369
   },
   {
    "i": 2,
    "text": "Then Steve Jobs came to see it,",
-   "start": 6.521,
-   "end": 8.521
+   "start": 5.689,
+   "end": 7.239
   },
   {
    "i": 3,
    "text": "in a deal that let Xerox buy a stake in Apple for about one million dollars.",
-   "start": 8.941,
-   "end": 13.862
+   "start": 7.709,
+   "end": 11.847
   },
   {
    "i": 4,
    "text": "Apple built those ideas into the Lisa and the Mac,",
-   "start": 14.182,
-   "end": 17.402
+   "start": 12.167,
+   "end": 14.847
   },
   {
    "i": 5,
    "text": "while Xerox mostly kept making copiers.",
-   "start": 17.982,
-   "end": 20.69
+   "start": 15.277,
+   "end": 17.722
   },
   {
    "i": 6,
    "text": "Today, Apple is worth trillions.",
-   "start": 21.01,
-   "end": 23.38
+   "start": 18.042,
+   "end": 19.902
   },
   {
    "i": 7,
    "text": "So, did Xerox give away the future? Option A.",
-   "start": 23.93,
-   "end": 27.45
+   "start": 20.452,
+   "end": 23.383
   },
   {
    "i": 8,
    "text": "Or did Jobs just see it first? Option B.",
-   "start": 27.65,
-   "end": 30.844
+   "start": 23.583,
+   "end": 26.259
   }
  ]
 }

@@ -73,7 +73,7 @@ log "skipped, previous run active" and stop.
 
 <2 short paragraphs: the story and the payoff number.>
 
-Empire Files #NN — follow for a new business story every day.
+Follow Empire Files for a new business story every day.
 📌 Empire Files — every empire has a story. Subscribe for more business rise-and-fall stories.
 
 Sources: <sources from script.json, short form>.
@@ -91,7 +91,7 @@ running on the Windows PC anyway, log "skipped: cloud task owns the pipeline" an
    if someone else claimed that number or topic, pick the next one. Never build a number or topic that is already
    claimed, built or on the channel.
 2. **Right before each YouTube upload,** list the channel's videos (`search?forMine=true&type=video&order=date&maxResults=50`)
-   and check titles and descriptions for the same brand/topic and for `Empire Files #NN`. If it's already there,
+   and check titles and descriptions for the same brand/topic . If it's already there,
    don't upload: log "duplicate, skipped" and move on.
 3. **One upload attempt per video per run.** If `youtube_upload_video` returns an error or times out, check the channel
    again before any retry: an upload can succeed even when the tool reports a failure. If you can't tell, don't
