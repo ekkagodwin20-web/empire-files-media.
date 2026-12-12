@@ -33,7 +33,7 @@ Next episode number: **#17**.
 
 ## 3. Voice and captions
 
-- Voice `bm_george` (UK documentary), **speed 0.93**, outro 1.2 → about 32 s for ~75 words.
+- **Female voice only: `af_heart`, speed 1.0.** Never a male voice (owner said no male voice, 12 Dec 2026). Outro 1.2 → about 30 s for ~75 words.
 - **Never end a line on a bare "A." or "B."** Kokoro says "eh?" / "be". Say **"Option A." / "Option B."** (verified with Whisper).
 - Caption chunks (`caps`) are matched to spoken words by their **first word**. If the chunk starts with a number written
   differently from how it's spoken ("$2.5 million" vs "two and a half million"), the next chunk's first word must be
