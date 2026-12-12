@@ -133,6 +133,51 @@ def music_tension():
     x = lp(x, 2200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_comeback():
+    # Background music used in the Marvel Short (the owner's favourite). Calm pluck build, drop at the turn, upbeat comeback.
+    W_ = json.loads((P / 'data/words.json').read_text()); Ls = json.loads((P / 'data/lines.json').read_text())['lines']
+    TURN = int(script.get('turn', max(1, len(Ls) // 2 - 1)))   # index of the line where the story turns; set "turn" in script.json
+    TURN = min(TURN, len(Ls) - 2)
+    drop = [w for w in W_ if w['line'] == TURN][-1]['e']; back = Ls[TURN + 1]['start'] - 0.05
+    x = np.zeros(N)
+    def put(sig, t0, g=1.0):
+        i = int(t0 * SR); n = min(len(sig), N - i)
+        if n > 0 and i >= 0: x[i:i + n] += sig[:n] * g
+    def pluck(f, d=0.35, dec=9, bright=0.35):
+        t = tt(d); return (np.sin(2*np.pi*f*t) + bright*np.sin(4*np.pi*f*t) + 0.12*np.sin(6*np.pi*f*t)) * env(len(t), 0.003, dec)
+    def bass(f, d):
+        t = tt(d); return (np.sin(2*np.pi*f*t) + 0.3*np.sin(4*np.pi*f*t)) * env(len(t), 0.01, 4)
+    def kick():
+        t = tt(0.25); f = 110*np.exp(-t*18) + 45; return np.sin(2*np.pi*np.cumsum(f)/SR) * env(len(t), 0.002, 14)
+    b = 60/112; e8 = b/2
+    progA = [(110.0,[220.0,261.6,329.6]),(87.3,[174.6,220.0,261.6]),(98.0,[196.0,246.9,293.7]),(82.4,[164.8,207.7,246.9])]
+    k = 0; t0 = 0.15
+    while t0 < drop - 0.05:
+        root, ch = progA[int(t0/(b*4)) % 4]; prog = t0/drop
+        if k % 8 == 0: put(bass(root, b*4), t0, 0.5)
+        if k % 2 == 0: put(kick(), t0, 0.25 + 0.25*prog)
+        put(pluck(ch[[0,2,1,2][k % 4]] * (2 if k % 8 >= 6 else 1), 0.3, 12), t0, 0.16 + 0.12*prog)
+        if prog > 0.45 and k % 4 == 3: put(pluck(ch[2]*2, 0.25, 14), t0, 0.08)
+        k += 1; t0 += e8
+    sw = tt(1.6); f = 200*np.exp(sw*0.9); put(np.sin(2*np.pi*np.cumsum(f)/SR) * (sw/1.6)**2 * 0.25, drop - 1.6)
+    b2 = 60/124; e2 = b2/2
+    progB = [(130.8,[261.6,329.6,392.0]),(98.0,[196.0,246.9,293.7]),(110.0,[220.0,261.6,329.6]),(87.3,[174.6,220.0,261.6])]
+    put(pluck(523.3,1.2,3,0.5), back, 0.35); put(pluck(659.3,1.2,3,0.5), back, 0.25)
+    k = 0; t0 = back
+    while t0 < DUR - 0.3:
+        root, ch = progB[int((t0-back)/(b2*4)) % 4]
+        if k % 8 == 0: put(bass(root, b2*2), t0, 0.55)
+        if k % 8 == 4: put(bass(root*1.5, b2*2), t0, 0.45)
+        if k % 2 == 0: put(kick(), t0, 0.5)
+        up = 2 if k % 8 in (2, 6) else 1
+        put(pluck(ch[[0,1,2,1,2,0,2,1][k % 8]]*up, 0.3, 10, 0.5), t0 + (0.02 if k % 2 else 0), 0.2)
+        if k % 16 == 14: put(pluck(ch[2]*2, 0.5, 6), t0, 0.12)
+        k += 1; t0 += e2
+    for fq in [261.6, 329.6, 392.0, 523.3]: put(pluck(fq, 1.6, 2.5, 0.4), max(back, DUR - 1.7), 0.18)
+    x = lp(x, 4200); fade = np.ones(N); fo = int(0.9*SR); fade[-fo:] = np.linspace(1, 0, fo)
+    tm = np.arange(N)/SR; fade[(tm > drop + 0.02) & (tm < back)] = 0
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -149,7 +194,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else None
+    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_comeback() if mus == 'comeback' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)

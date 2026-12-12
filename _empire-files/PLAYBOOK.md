@@ -34,6 +34,7 @@ Next episode number: **#17**.
 ## 3. Voice and captions
 
 - **Female voice only: `af_heart`, speed 1.0.** Never a male voice (owner said no male voice, 12 Dec 2026). Outro 1.2 → about 30 s for ~75 words.
+- **Music: always `"music": "comeback"`** (the Marvel Short's background music, owner's pick 12 Dec 2026). Set `"turn"` in script.json to the line index where the story turns (the music drops there and comes back upbeat).
 - **Never end a line on a bare "A." or "B."** Kokoro says "eh?" / "be". Say **"Option A." / "Option B."** (verified with Whisper).
 - Caption chunks (`caps`) are matched to spoken words by their **first word**. If the chunk starts with a number written
   differently from how it's spoken ("$2.5 million" vs "two and a half million"), the next chunk's first word must be
