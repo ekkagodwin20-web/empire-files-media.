@@ -1,0 +1,160 @@
+{
+ "title": "Netflix: The Price Rise It Regretted",
+ "voice_blend": {
+  "af_heart": 0.7,
+  "af_bella": 0.3
+ },
+ "say": {
+  "netflix": [
+   "net",
+   "flicks"
+  ],
+  "quickster": [
+   "quick",
+   "stir"
+  ],
+  "hbo": [
+   "h",
+   "b",
+   "o"
+  ]
+ },
+ "music_plan": [
+  [
+   0,
+   "happy"
+  ],
+  [
+   4,
+   "dark"
+  ],
+  [
+   5,
+   "sneaky"
+  ],
+  [
+   8,
+   "dark"
+  ],
+  [
+   13,
+   "win"
+  ]
+ ],
+ "reveals": [
+  3,
+  8,
+  15
+ ],
+ "lines": [
+  {
+   "text": "Netflix had the perfect deal.",
+   "caps": "Netflix | had the | *perfect | deal.",
+   "speed": 1.05,
+   "gap": 0.08
+  },
+  {
+   "text": "Movies by mail, plus streaming, one price.",
+   "caps": "Movies | by mail, | plus | *streaming, | *one price.",
+   "speed": 1.08,
+   "gap": 0.12
+  },
+  {
+   "text": "Then the boss raised it...",
+   "caps": "Then | the boss | raised it...",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "sixty percent!",
+   "caps": "*sixty | *percent!",
+   "speed": 0.95,
+   "gap": 0.18
+  },
+  {
+   "text": "And people lost it!",
+   "caps": "And | people | *lost it!",
+   "speed": 1.1,
+   "gap": 0.16
+  },
+  {
+   "text": "So he said sorry...",
+   "caps": "So he | said | *sorry...",
+   "speed": 1.0,
+   "gap": 0.16
+  },
+  {
+   "text": "and split Netflix in two.",
+   "caps": "and *split | Netflix | *in two.",
+   "speed": 1.03,
+   "gap": 0.14
+  },
+  {
+   "text": "The DVDs even got a new name:",
+   "caps": "The DVDs | even got | a new | name:",
+   "speed": 1.08,
+   "gap": 0.24
+  },
+  {
+   "text": "Quickster.",
+   "caps": "*Qwikster.",
+   "speed": 0.92,
+   "gap": 0.3
+  },
+  {
+   "text": "Yeah... seriously.",
+   "caps": "Yeah... | *seriously.",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "Now you needed two websites, two bills.",
+   "caps": "Now | you needed | *two websites, | *two bills.",
+   "speed": 1.08,
+   "gap": 0.14
+  },
+  {
+   "text": "That quarter, eight hundred thousand people quit.",
+   "caps": "That | quarter, | *800,000 | people | *quit.",
+   "speed": 1.08,
+   "gap": 0.16
+  },
+  {
+   "text": "Three weeks later, Quickster was dead.",
+   "caps": "Three weeks | later, | Qwikster | *was dead.",
+   "speed": 1.03,
+   "gap": 0.3
+  },
+  {
+   "text": "But his hunch was right: streaming was the future.",
+   "caps": "But | his hunch | *was right: | streaming | was the | *future.",
+   "speed": 1.04,
+   "gap": 0.14
+  },
+  {
+   "text": "So Netflix made its own shows,",
+   "caps": "So | Netflix | made its | *own shows,",
+   "speed": 1.08,
+   "gap": 0.1
+  },
+  {
+   "text": "and within two years, it passed HBO!",
+   "caps": "and | within | two years, | *it passed | *HBO!",
+   "speed": 1.05,
+   "gap": 0.28
+  },
+  {
+   "text": "Right idea. Terrible name.",
+   "caps": "Right | idea. | *Terrible | *name.",
+   "speed": 0.96,
+   "gap": 0.5
+  }
+ ],
+ "sources": [
+  "PBS NewsHour, 10 Oct 2011",
+  "The Week, 2013 (60% rise, 805,000 lost, 29.2M vs HBO 28.7M US)",
+  "GeekWire, 18 Sept 2011 (Hastings post)",
+  "Phys.org/AP, Sept 2011 (two websites, separate payment)",
+  "TechRadar, Q3 2011 (24.59M to 23.79M)"
+ ]
+}
